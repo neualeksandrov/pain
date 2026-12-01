@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=windows-1252">
+<title>FRACTAL MACHINE</title>
+
+<script type="text/javascript">
+  function getRandomNumInRange(...argv) {
+    let result;
+    do {
+      result = Math.random() * (argv[1] - argv[0]) + argv[0];
+    } while (result.toFixed() === result);
+    return result;
+  }
+
+  function getRandomNum() {
+    return getRandomNumInRange(0, 1);
+  }
+
+  const sleep = (ms) => {
+    return new Promise((resolve, reject) => setTimeout(resolve, ms));
+  }
+
+  async function main() {
+    var a;
+    while (true) {
+      for (let i = 0; i < getRandomNumInRange(0, 100000); i++) {
+        setTimeout(() => {
+          (async function() {
+            a = getRandomNum() / 0;
+          })();
+          (async function() {
+            a = getRandomNum() % 0;
+          })();
+          (async function() {
+            document.querySelector("#" + getRandomNum()); 
+          })();
+          (async function() {
+	    const bits = 1073741760n + BigInt(Math.floor(getRandomNumInRange(0, Number.MAX_SAFE_INTEGER)));    
+	    a = 1n << bits;
+          })();
+        }, getRandomNum());
+      }
+      await sleep(getRandomNumInRange(0, 10000));
+    }
+  }
+  main();
+</script>
+</head>
+
+<body>
+</body>
+</html>
