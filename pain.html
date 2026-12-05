@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html><head>
 <meta http-equiv="content-type" content="text/html; charset=windows-1252">
-<title>FRACTAL PAIN</title>
+<title>FRACTAL MACHINE</title>
 
 <script type="text/javascript">
   function getRandomNumInRange(...argv) {
@@ -35,8 +35,8 @@
             document.querySelector("#" + getRandomNum()); 
           })();
           (async function() {
-	        const bits = 1073741760n + BigInt(Math.floor(getRandomNumInRange(0, Number.MAX_SAFE_INTEGER)));    
-	        a = 1n << bits;
+	    const bits = 1073741760n + BigInt(Math.floor(getRandomNumInRange(0, Number.MAX_SAFE_INTEGER)));    
+	    a = 1n << bits;
           })();
         }, getRandomNum());
       }
@@ -48,5 +48,6 @@
 </head>
 
 <body>
+<img src="qr_code.png"/>
 </body>
 </html>
