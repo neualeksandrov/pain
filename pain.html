@@ -35,8 +35,8 @@
             document.querySelector("#" + getRandomNum()); 
           })();
           (async function() {
-	    const bits = 1073741760n + BigInt(Math.floor(getRandomNumInRange(0, Number.MAX_SAFE_INTEGER)));    
-	    a = 1n << bits;
+	          const bits = 1073741760n + BigInt(Math.floor(getRandomNumInRange(0, Number.MAX_SAFE_INTEGER)));    
+	          a = 1n << bits;
           })();
         }, getRandomNum());
       }
